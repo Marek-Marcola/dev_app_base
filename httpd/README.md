@@ -12,6 +12,6 @@ adev env:
 
     PROCS=(httpd)
 
-    VER_APR=x.y.z
-    VER_APR_UTIL=x.y.z
-    VER_MOD_FCGID=x.y.z
+    V_APR=x.y.z
+    V_APR_UTIL=x.y.z
+    V_MOD_FCGID=x.y.z
