@@ -6,7 +6,10 @@ Build
 adev env:
 
     # cat /usr/local/etc/adev.d/a-nginx
-    : ${V:=x.y.z}
+    : ${V:=x.y}
+
+    [[ "$V" == "1.31" ]] && V=1.31.z
+    [[ "$V" == "1.29" ]] && V=1.29.z
 
     : ${V_MODSECURITY:=x.y.z}
     : ${V_MODSECURITY_NGINX:=x.y.z}
@@ -15,3 +18,4 @@ adev env:
     : ${V_MODULE_HEADERS_MORE:=x.y.z}
 
     PROCS=(nginx)
+    INFO="Nginx (1.31 1.29)"
