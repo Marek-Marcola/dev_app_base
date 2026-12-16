@@ -6,9 +6,9 @@ Build
 adev env:
 
     # cat /usr/local/etc/adev.d/a-suricata
-    : ${V:=x.y}
+    : ${V:="x.y"}
 
-    [[ "$V" == "8.0" ]] && V=8.0.z
+    [[ "$V" == "8.0" ]] && V="8.0.z"
 
     PROCS=(suricata)
-    INFO="Suricata (8.0)"
+    INFO="suricata (8.0)"
