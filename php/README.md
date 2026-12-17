@@ -14,7 +14,7 @@ adev env:
     [[ "$V" == "8.3" ]] && V=8.3.z
     [[ "$V" == "8.2" ]] && V=8.2.z
 
-    PROCS=(php)
-    INFO="PHP (8.6 8.5 8.4 8.3 8.2)"
+    : ${V_EXT_APCU:=x.y.z}
 
-    VER_EXT_APCU=x.y.z
+    PROCS=(php)
+    INFO="php (8.6 8.5 8.4 8.3 8.2)"
