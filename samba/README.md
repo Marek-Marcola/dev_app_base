@@ -12,4 +12,4 @@ adev env:
     [[ "$V" == "4.24" ]] && V=4.24.z
 
     PROCS=(samba)
-    INFO="Samba (4.25 4.24)"
+    INFO="samba (4.25 4.24)"
