@@ -11,4 +11,4 @@ adev env:
     [[ "$V" == "5" ]] && V=5.y
 
     PROCS=(stunnel)
-    INFO="Stunnel (5)"
+    INFO="stunnel (5)"
