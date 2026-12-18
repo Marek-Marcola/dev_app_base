@@ -18,4 +18,4 @@ adev env:
     : ${V_MODULE_HEADERS_MORE:=x.y.z}
 
     PROCS=(nginx)
-    INFO="Nginx (1.31 1.29)"
+    INFO="nginx (1.31 1.29)"
