@@ -13,4 +13,4 @@ adev env:
     [[ "$V" == "1" ]] && V=1.y.z
 
     PROCS=(libjwt)
-    INFO="Libjwt (3 2 1)"
+    INFO="libjwt (3 2 1)"
