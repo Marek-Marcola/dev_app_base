@@ -16,4 +16,4 @@ adev env:
     : ${V_HDF5=x.y.z}
 
     PROCS=(slurm)
-    INFO="Slurm (26.11 26.05)"
+    INFO="slurm (26.11 26.05)"
