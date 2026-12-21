@@ -12,7 +12,7 @@ adev env:
     [[ "$V" == "6" ]] && V=6.y
     [[ "$V" == "5" ]] && V=5.y
 
-    PROCS=(squid)
-    INFO="Squid (7 6 5)"
+    V_LANG=yyyymmdd
 
-    VER_LANG=yyyymmdd
+    PROCS=(squid)
+    INFO="squid (7 6 5)"
