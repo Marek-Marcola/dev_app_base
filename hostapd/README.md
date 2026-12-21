@@ -11,4 +11,4 @@ adev env:
     [[ "$V" == "2" ]] && V=2.y.z
 
     PROCS=(hostapd)
-    INFO="Hostapd (2)"
+    INFO="hostapd (2)"
