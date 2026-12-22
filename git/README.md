@@ -6,9 +6,9 @@ Build
 adev env:
 
     # cat /usr/local/etc/adev.d/a-git
-    : ${V:=x.y}
+    : ${V:=x}
 
-    [[ "$V" == "2.56" ]] && V=2.56.z
+    [[ "$V" == "2" ]] && V=2.y.z
 
     PROCS=(git)
-    INFO="Git (2.56)"
+    INFO="git (2)"
