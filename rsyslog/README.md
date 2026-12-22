@@ -15,4 +15,4 @@ adev env:
     : ${V_LIBLOGNORM:=x.y.z}
 
     PROCS=(rsyslog)
-    INFO="Rsyslog (8.26)"
+    INFO="rsyslog (8.26)"
