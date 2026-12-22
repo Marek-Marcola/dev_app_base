@@ -15,4 +15,4 @@ adev env:
     [[ "$V" == "3.2" ]] && V=3.2.z
 
     PROCS=(ruby)
-    INFO="Ruby (4.0 3.4 3.3 3.2)"
+    INFO="ruby (4.0 3.4 3.3 3.2)"
