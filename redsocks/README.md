@@ -9,4 +9,4 @@ adev env:
     : ${V:=x.y}
 
     PROCS=(redsocks)
-    INFO="Redsocks (0.5)"
+    INFO="redsocks (0.5)"
