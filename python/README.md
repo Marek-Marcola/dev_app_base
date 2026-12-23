@@ -16,4 +16,4 @@ adev env:
     [[ "$V" == "3.11" ]] && V=3.11.z
 
     PROCS=(python)
-    INFO="Python (3.15 3.14 3.13 3.12 3.11)"
+    INFO="python (3.15 3.14 3.13 3.12 3.11)"
