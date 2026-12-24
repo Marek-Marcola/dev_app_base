@@ -11,4 +11,4 @@ adev env:
     [[ "$V" == "2.7" ]] && V=2.7.z
 
     PROCS=(openvpn)
-    INFO="OpenVPN (2.7)"
+    INFO="openvpn (2.7)"
