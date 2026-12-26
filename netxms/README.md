@@ -12,4 +12,4 @@ adev env:
     [[ "$V" == "6" ]] && V=6.y.z
 
     PROCS=(netxms)
-    INFO="NetXMS (7 6)"
+    INFO="netxms (7 6)"
