@@ -14,4 +14,4 @@ adev env:
     [[ "$V" == "2.4" ]] && V=2.4.z
 
     PROCS=(openldap)
-    INFO="OpenLDAP (2.7 2.6 2.5 2.4)"
+    INFO="openldap (2.7 2.6 2.5 2.4)"
