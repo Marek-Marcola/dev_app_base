@@ -11,4 +11,4 @@ adev env:
     [[ "$V" == "1.24" ]] && V=1.24.z
 
     PROCS=(openfortivpn)
-    INFO="Openfortivpn (1.24)"
+    INFO="openfortivpn (1.24)"
