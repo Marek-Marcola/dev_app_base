@@ -12,4 +12,4 @@ adev env:
     [[ "$V" == "2.4" ]] && V=2.4.z
 
     PROCS=(nagios-plugins)
-    INFO="Nagios Plugins (2.5 2.4)"
+    INFO="nagios-plugins (2.5 2.4)"
