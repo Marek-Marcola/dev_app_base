@@ -12,4 +12,4 @@ adev env:
     [[ "$V" == "4.1" ]] && V=4.1.z
 
     PROCS=(nagios-nrpe)
-    INFO="Nagios NRPE (4.2 4.1)"
+    INFO="nagios-nrpe (4.2 4.1)"
